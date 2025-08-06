@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rahma & Rudi Wedding</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background: #fffaf5;
+      color: #333;
+    }
+    header {
+      background: #fcefe3;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+      color: #c49b66;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.1em;
+    }
+    section {
+      padding: 30px 20px;
+      text-align: center;
+    }
+    iframe {
+      width: 90%;
+      max-width: 400px;
+      height: 250px;
+      border: 0;
+      border-radius: 10px;
+    }
+    .galeri {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .galeri img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    audio {
+      margin-top: 20px;
+    }
+    footer {
+      background: #fcefe3;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rahma & Rudi</h1>
+    <p>Dengan penuh cinta kami mengundang Anda ke acara pernikahan kami</p>
+  </header>
+
+  <section>
+    <h2>🗓 Minggu, 24 Agustus 2025</h2>
+    <p>⏰ Pukul 10.00 WIB - Selesai</p>
+    <p>📍 Gedung Serbaguna Pasaman Barat</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3..." allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <section>
+    <h2>💖 Galeri Kami</h2>
+    <div class="galeri">
+      <img src="https://via.placeholder.com/150" alt="Foto 1">
+      <img src="https://via.placeholder.com/150" alt="Foto 2">
+      <img src="https://via.placeholder.com/150" alt="Foto 3">
+    </div>
+  </section>
+
+  <section>
+    <h2>🎵 Lagu Latar</h2>
+    <audio controls autoplay loop>
+      <source src="https://example.com/lagu.mp3" type="audio/mpeg">
+      Browser kamu tidak mendukung pemutar audio.
+    </audio>
+  </section>
+
+  <footer>
+    <p>Rahma & Rudi - 2025</p>
+    <p>Hubungi kami: 0812-XXXX-XXXX</p>
+  </footer>
+
+</body>
+</html>
